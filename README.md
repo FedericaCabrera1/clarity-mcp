@@ -48,6 +48,12 @@ Add "Buy printer ink" to my Clarity list for tomorrow at 10:00.
 What do I have on my Clarity list this week?
 ```
 
+## Try it on Glama
+
+[![Clarity Voice Planner MCP connector](https://glama.ai/mcp/connectors/online.withclarity/clarity-voice-planner/badges/score.svg)](https://glama.ai/mcp/connectors/online.withclarity/clarity-voice-planner)
+
+Clarity Voice Planner is listed on [Glama](https://glama.ai/mcp/connectors/online.withclarity/clarity-voice-planner). There you can browse its tools, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you connect it.
+
 ## About
 
 Clarity is made by Federica Cabrera Doglio. The server is hosted by Clarity and its source code is not public; this repository is its documentation. Privacy policy: https://www.withclarity.online/privacy-policy
