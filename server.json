@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "online.withclarity/clarity-voice-planner",
+  "title": "Clarity Voice Planner",
+  "description": "Your Clarity to-do list from any AI chat: see your week, add tasks, mark them done, move them.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.withclarity.online/connect",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.withclarity.online/mcp"
+    }
+  ]
+}
